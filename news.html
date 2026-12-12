@@ -63,6 +63,16 @@ section{padding:4.5rem 0}
 .news-card a.cta{font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--gold)}
 .news-card a.cta:hover{color:var(--gold-bright)}
 
+.edition{margin-bottom:1.4rem;color:var(--cream-dim)}
+.family-news{max-width:760px;margin:0 auto 2.5rem}
+.family-news h3:not(:first-child){margin-top:1.5rem}
+/* Christmas concert feature */
+.concert-feature{max-width:760px;margin:0 auto 1.4rem;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(1.25rem,4vw,2.5rem);align-items:center;scroll-margin-top:8rem}
+.concert-feature img{width:100%;height:auto}
+.concert-feature h3{font-size:clamp(2rem,4vw,3rem)}
+.concert-feature .concert-time{color:var(--cream);font-weight:700}
+@media(max-width:600px){.concert-feature{grid-template-columns:1fr}.concert-feature .poster{grid-row:2}}
+
 /* Calendar */
 .cal-section{background:var(--paper);color:var(--ink)}
 .cal-section .eyebrow{color:var(--wine)}
@@ -137,7 +147,32 @@ footer p{font-size:.82rem;color:#8d8199}
 <section id="news">
   <div class="wrap">
     <span class="eyebrow">The latest</span>
-    <h2>News from SPEAK!</h2>
+    <h2>SPEAK! Family News</h2>
+    <p class="edition">December 2026 and January 2027</p>
+    <article class="news-card concert-feature" id="christmas-out-loud" aria-labelledby="concert-title">
+      <a class="poster" href="christmas-out-loud-2026.jpg" aria-label="Open the full Christmas Out Loud! poster"><img src="christmas-out-loud-2026.jpg" width="900" height="1350" alt="Christmas Out Loud! poster showing a Santa-hatted singer at the microphone"></a>
+      <div>
+        <span class="date-chip">Christmas concert</span>
+        <h3 id="concert-title">Christmas Out Loud!</h3>
+        <p>Our Christmas concert is almost here, and we'd love to see your whole family in the audience. SPEAK! students take the stage with Bernadette for an afternoon of holiday music, big voices, and a lot of joy.</p>
+        <p class="concert-time"><time datetime="2026-12-20">Sunday, December 20, 2026</time><br><time datetime="2026-12-20T15:00:00-08:00">3 PM</time> &ndash; <time datetime="2026-12-20T18:00:00-08:00">6 PM</time> Pacific</p>
+        <p><strong>Sammamish Valley Grange Hall</strong><br>14654 148th Ave NE<br>Woodinville, WA 98072</p>
+        <p><strong>Free and open to everyone!</strong></p>
+        <p>Bring grandparents, cousins, neighbors, anyone who's cheered your student on this year. Every voice on that stage worked hard to get there, and there's nothing like a full room to show them it mattered.</p>
+        <a class="cta" href="https://www.google.com/maps/search/?api=1&amp;query=14654+148th+Ave+NE+Woodinville+WA+98072">Get directions &rarr;</a>
+      </div>
+    </article>
+    <div class="news-card family-news">
+      <h3 id="class-schedule">Class schedule</h3>
+      <p>Saturday classes run as usual, 12 to 2 PM, right up until the concert. After the show, SPEAK! takes a winter break, and classes start back up in March. We'll send the exact restart date as it gets closer.</p>
+      <h3 id="newport-assembly">Bernadette at Newport High School</h3>
+      <p>On <time datetime="2027-01-15">Friday, January 15</time>, Bernadette will speak to Newport High School students for Martin Luther King Jr. Day. She'll share the civil rights legacy in her own family and how she carries it forward today, lifting up her community through music. <strong>This is a school assembly, so it's for students only.</strong></p>
+      <h3 id="nuhsa-awards">A big honor for Bernadette</h3>
+      <p>Bernadette was named a 2026 Human Services Champion Select Nominee by the North Urban Human Services Alliance (NUHSA). The awards celebration is <time datetime="2027-01-20">Wednesday, January 20</time>, from 5 to 7 PM at Shoreline City Hall. Families are welcome to come cheer her on. Just RSVP by emailing <a href="mailto:staff@nuhsa.org">staff@nuhsa.org</a>.</p>
+      <h3>What we're working on in class</h3>
+      <p>Bernadette teaches with the 4 M's: Music, Metronome, Microphone, and Mirror. Together they help students say more than one word at a time, one song hook at a time. Want to keep it going over the break? Put on a favorite song and sing the chorus together. That's practice, and it counts.</p>
+    </div>
+    <h2>Earlier news</h2>
     <div class="feed" id="news-feed"><article class="news-card"><span class="date-chip">October 2026</span><h3>Gala week: The Life of a Voice</h3><p>The first annual SPEAK! Gala is Saturday, October 11, 5 to 9 PM, at McMenamins Anderson School in Bothell, landing on the first ever Bernadette Bascom Day. Sunset Luau dinner buffet with every ticket, karaoke all evening (Bernadette closes it out herself), a screening of Bernadette’s Touch, and a silent auction. Tickets from $75, with a $75 option that sponsors a SPEAK! student’s seat.</p><a class="cta" href="https://speakmusicaslanguage.org/gala">Get tickets →</a></article><article class="news-card"><span class="date-chip">October 2026</span><h3>Gala giving is ahead of schedule</h3><p>Three months of community generosity have put gala giving ahead of schedule, before the auction has even opened. Thank you. Every dollar goes to putting students on stage.</p><a class="cta" href="index.html#donate">Join in →</a></article><article class="news-card"><span class="date-chip">September 1, 2026</span><h3>Bothell proclaims Bernadette Bascom Day</h3><p>At Bothell City Council, the proclamation was read naming Bernadette a Hometown Hero and declaring October 11 Bernadette Bascom Day. Sixty-three years after her father was arrested at Gwynn Oak for insisting every person deserves dignity, a city set aside a day for his daughter.</p><a class="cta" href="timeline.html">Read her story →</a></article><article class="news-card"><span class="date-chip">September 2026</span><h3>Fall classes are back in session</h3><p>With the school year underway, SPEAK! classes have resumed. Students are back to breath, rhythm, and song, and working toward their next time on stage.</p></article></div>
   </div>
 </section>
@@ -149,18 +184,18 @@ footer p{font-size:.82rem;color:#8d8199}
     <div class="cal-wrap">
       <div class="cal-card">
         <div class="cal-head">
-          <h3 id="cal-title">October 2026</h3>
+          <h3 id="cal-title">December 2026</h3>
           <div class="cal-nav">
             <button type="button" id="cal-prev" aria-label="Previous month">&larr;</button>
             <button type="button" id="cal-next" aria-label="Next month">&rarr;</button>
           </div>
         </div>
-        <div id="cal-grid"><table class="cal"><caption>October 2026</caption><thead><tr><th scope="col">Sun</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th></tr></thead><tbody><tr><td class="other"></td><td class="other"></td><td class="other"></td><td class="other"></td><td><span class="dnum">1</span></td><td><span class="dnum">2</span></td><td><span class="dnum">3</span></td></tr><tr><td><span class="dnum">4</span></td><td><span class="dnum">5</span></td><td><span class="dnum">6</span></td><td><span class="dnum">7</span></td><td><span class="dnum">8</span></td><td><span class="dnum">9</span></td><td><span class="dnum">10</span></td></tr><tr><td class="has-event"><span class="dnum">11</span><span class="dot" title="The Life of a Voice: the first annual SPEAK! Gala"></span></td><td><span class="dnum">12</span></td><td><span class="dnum">13</span></td><td><span class="dnum">14</span></td><td><span class="dnum">15</span></td><td><span class="dnum">16</span></td><td><span class="dnum">17</span></td></tr><tr><td><span class="dnum">18</span></td><td><span class="dnum">19</span></td><td><span class="dnum">20</span></td><td><span class="dnum">21</span></td><td><span class="dnum">22</span></td><td><span class="dnum">23</span></td><td><span class="dnum">24</span></td></tr><tr><td><span class="dnum">25</span></td><td><span class="dnum">26</span></td><td><span class="dnum">27</span></td><td><span class="dnum">28</span></td><td><span class="dnum">29</span></td><td><span class="dnum">30</span></td><td><span class="dnum">31</span></td></tr></tbody></table></div>
+        <div id="cal-grid"><table class="cal"><caption>December 2026</caption><thead><tr><th scope="col">Sun</th><th scope="col">Mon</th><th scope="col">Tue</th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th></tr></thead><tbody><tr><td class="other"></td><td class="other"></td><td><span class="dnum">1</span></td><td><span class="dnum">2</span></td><td><span class="dnum">3</span></td><td><span class="dnum">4</span></td><td><span class="dnum">5</span></td></tr><tr><td><span class="dnum">6</span></td><td><span class="dnum">7</span></td><td><span class="dnum">8</span></td><td><span class="dnum">9</span></td><td><span class="dnum">10</span></td><td><span class="dnum">11</span></td><td class="has-event"><span class="dnum">12</span><span class="dot" title="Saturday SPEAK! class"></span></td></tr><tr><td><span class="dnum">13</span></td><td><span class="dnum">14</span></td><td><span class="dnum">15</span></td><td><span class="dnum">16</span></td><td><span class="dnum">17</span></td><td><span class="dnum">18</span></td><td class="has-event"><span class="dnum">19</span><span class="dot" title="Saturday SPEAK! class"></span></td></tr><tr><td class="has-event"><span class="dnum">20</span><span class="dot" title="Christmas Out Loud!"></span></td><td><span class="dnum">21</span></td><td><span class="dnum">22</span></td><td><span class="dnum">23</span></td><td><span class="dnum">24</span></td><td><span class="dnum">25</span></td><td><span class="dnum">26</span></td></tr><tr><td><span class="dnum">27</span></td><td><span class="dnum">28</span></td><td><span class="dnum">29</span></td><td><span class="dnum">30</span></td><td><span class="dnum">31</span></td><td class="other"></td><td class="other"></td></tr></tbody></table></div>
         <p class="cal-note">Gold days have an event. Class dates and times are posted here as each session is scheduled.</p>
       </div>
       <div>
         <h3 style="font-size:1.2rem;color:var(--ink);margin-bottom:1rem">Coming up</h3>
-        <ul class="up-list" id="up-list"><li><span class="u-date">October 11, 2026</span><div class="u-title"><a href="https://speakmusicaslanguage.org/gala" style="color:inherit">The Life of a Voice: the first annual SPEAK! Gala</a></div><div class="u-detail">5 to 9 PM, McMenamins Anderson School, Bothell. Tickets from $75, Sunset Luau buffet included.</div></li><li><span class="u-date">October 11, 2026</span><div class="u-title">Bernadette Bascom Day</div><div class="u-detail">The first annual, proclaimed by the City of Bothell.</div></li></ul>
+        <ul class="up-list" id="up-list"><li><span class="u-date">December 12, 2026</span><div class="u-title"><a href="#class-schedule" style="color:inherit">Saturday SPEAK! class</a></div><div class="u-detail">Noon to 2 PM.</div></li><li><span class="u-date">December 19, 2026</span><div class="u-title"><a href="#class-schedule" style="color:inherit">Saturday SPEAK! class</a></div><div class="u-detail">Noon to 2 PM. Classes resume in March.</div></li><li><span class="u-date">December 20, 2026</span><div class="u-title"><a href="#christmas-out-loud" style="color:inherit">Christmas Out Loud!</a></div><div class="u-detail">Free and open to everyone. 3–6 PM Pacific at Sammamish Valley Grange Hall, 14654 148th Ave NE, Woodinville, WA 98072.</div></li><li><span class="u-date">January 15, 2027</span><div class="u-title"><a href="#newport-assembly" style="color:inherit">Newport High School MLK assembly</a></div><div class="u-detail">Students only. Bernadette will speak about her family’s civil rights legacy.</div></li><li><span class="u-date">January 20, 2027</span><div class="u-title"><a href="#nuhsa-awards" style="color:inherit">NUHSA awards celebration</a></div><div class="u-detail">5–7 PM at Shoreline City Hall. Families welcome. RSVP by email to staff@nuhsa.org.</div></li></ul>
       </div>
     </div>
   </div>
@@ -225,6 +260,11 @@ var NEWS = [
 ];
 
 var EVENTS = [
+  { date:"2026-12-12", title:"Saturday SPEAK! class", detail:"Noon to 2 PM.", link:"#class-schedule" },
+  { date:"2026-12-19", title:"Saturday SPEAK! class", detail:"Noon to 2 PM. Classes resume in March.", link:"#class-schedule" },
+  { date:"2027-01-15", title:"Newport High School MLK assembly", detail:"Students only. Bernadette will speak about her family’s civil rights legacy.", link:"#newport-assembly" },
+  { date:"2027-01-20", title:"NUHSA awards celebration", detail:"5–7 PM at Shoreline City Hall. Families welcome. RSVP by email to staff@nuhsa.org.", link:"#nuhsa-awards" },
+  { date:"2026-12-20", title:"Christmas Out Loud!", detail:"Free and open to everyone. 3–6 PM Pacific at Sammamish Valley Grange Hall, 14654 148th Ave NE, Woodinville, WA 98072.", link:"#christmas-out-loud" },
   { date:"2026-10-11", title:"The Life of a Voice: the first annual SPEAK! Gala",
     detail:"5 to 9 PM, McMenamins Anderson School, Bothell. Tickets from $75, Sunset Luau buffet included.", link:"https://speakmusicaslanguage.org/gala" },
   { date:"2026-10-11", title:"Bernadette Bascom Day",
@@ -267,7 +307,8 @@ var SPOTLIGHT = {
 
   /* Calendar */
   var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
-  var view = { y:2026, m:9 }; /* month is 0-based: 9 = October */
+  var today = new Date();
+  var view = { y:today.getFullYear(), m:today.getMonth() };
 
   function eventsOn(y,m,d){
     var key = y + "-" + (m+1 < 10 ? "0" : "") + (m+1) + "-" + (d < 10 ? "0" : "") + d;
@@ -300,7 +341,10 @@ var SPOTLIGHT = {
   }
 
   function renderUpcoming(){
-    var sorted = EVENTS.slice().sort(function(a,b){ return a.date < b.date ? -1 : 1; });
+    var startOfToday = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    var sorted = EVENTS.filter(function(event){
+      return new Date(event.date + "T00:00:00") >= startOfToday;
+    }).sort(function(a,b){ return a.date.localeCompare(b.date); });
     var html = "";
     for(var i=0;i<sorted.length;i++){
       var e = sorted[i];
@@ -314,8 +358,8 @@ var SPOTLIGHT = {
     el("up-list").innerHTML = html || '<li><div class="u-detail">New dates are posted here as they are scheduled.</div></li>';
   }
 
-  if(el("cal-grid") && !el("cal-grid").firstChild){ renderCal(); renderUpcoming(); }
-  else { renderUpcoming(); }
+  renderCal();
+  renderUpcoming();
 
   el("cal-prev").onclick = function(){ view.m--; if(view.m<0){view.m=11;view.y--;} renderCal(); };
   el("cal-next").onclick = function(){ view.m++; if(view.m>11){view.m=0;view.y++;} renderCal(); };
